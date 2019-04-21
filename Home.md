@@ -2,4 +2,4 @@
 Wireframe 3D Model Editor
 
 ## UML
-![](uploads/uml.jpg)
+![](https://github.com/architectv/Skeleton-3D/blob/master/uploads/uml.jpg?raw=true)
