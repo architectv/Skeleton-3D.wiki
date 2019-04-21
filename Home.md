@@ -2,4 +2,4 @@
 Wireframe 3D Model Editor
 
 ## UML
-![alt text](uploads/uml.jpg)
+![](uploads/uml.jpg)
